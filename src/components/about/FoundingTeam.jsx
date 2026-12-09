@@ -22,7 +22,7 @@ const TEAM_MEMBERS = [
   {
     id: '01',
     name: 'Sarathi',
-    role: 'Founder & CEO',
+    role: 'Co-founder & CEO',
     badgeClass: 'bg-primary text-white',
     photo: sarathiPhoto,
     photoClass: 'object-[50%_14%]',
