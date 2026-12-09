@@ -35,9 +35,7 @@ const AboutUs = () => {
           className="max-w-4xl mx-auto mb-16 rounded-2xl p-8 md:p-10 bg-white shadow-md text-secondary"
         >
           <p className="text-lg md:text-xl text-gray-800 font-metropolis leading-relaxed text-center">
-            At SHADE, we believe commuting is more than travel—it's connection, sustainability, and community. 
-            We're dedicated to transforming how college students move around campus and the city, making transportation 
-            more affordable, environmentally friendly, and socially enriching.
+            SHADE is a bike ride-sharing app that helps you find people travelling in the same direction. Whether you&apos;re commuting to college, heading to work, or travelling across the city, SHADE makes it easier to discover and share rides.
           </p>
         </motion.div>
 
